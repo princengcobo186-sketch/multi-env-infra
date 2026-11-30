@@ -54,7 +54,7 @@ jobs:
           [ -n "${region}" ] || { echo "region not found in live/${ENVIRONMENT}/env.hcl" >&2; exit 1; }
           echo "AWS_REGION=${region}" >> "${GITHUB_ENV}"
 
-      - uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+      - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           aws-access-key-id: ${{ secrets.AWS_PLAN_ACCESS_KEY_ID_DEV }}
           aws-secret-access-key: ${{ secrets.AWS_PLAN_SECRET_ACCESS_KEY_DEV }}
